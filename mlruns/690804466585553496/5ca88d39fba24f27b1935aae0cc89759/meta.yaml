@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/mac117/mlai/dvcthing/mlruns/690804466585553496/5ca88d39fba24f27b1935aae0cc89759/artifacts
+end_time: 1758198817703
+entry_point_name: ''
+experiment_id: '690804466585553496'
+lifecycle_stage: active
+run_id: 5ca88d39fba24f27b1935aae0cc89759
+run_name: LogReg_run
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758198817687
+status: 4
+tags: []
+user_id: mac117

@@ -1,0 +1,10 @@
+artifact_location: file:///Users/mac117/mlai/dvcthing/mlruns/690804466585553496/models/m-be21439ddee54aa590fc6e8e4753dbd5/artifacts
+creation_timestamp: 1758200511905
+experiment_id: '690804466585553496'
+last_updated_timestamp: 1758200516392
+model_id: m-be21439ddee54aa590fc6e8e4753dbd5
+model_type: null
+name: model
+source_run_id: 39ab99b9563b418881cfb284d7147a1f
+status: 2
+status_message: null

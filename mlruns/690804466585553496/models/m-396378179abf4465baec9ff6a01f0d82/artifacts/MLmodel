@@ -1,0 +1,22 @@
+artifact_path: file:///Users/mac117/mlai/dvcthing/mlruns/690804466585553496/models/m-396378179abf4465baec9ff6a01f0d82/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.3.2
+model_id: m-396378179abf4465baec9ff6a01f0d82
+model_size_bytes: 916
+model_uuid: m-396378179abf4465baec9ff6a01f0d82
+prompts: null
+run_id: b0d9e27a36c94744ad2929b7e6f1dbbc
+utc_time_created: '2025-09-18 13:02:29.511248'
